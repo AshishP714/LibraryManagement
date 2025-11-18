@@ -1,2 +1,10 @@
-JDBC_With_ModularApproach
-JDBC Code with modular approach where created three packages to manage Class that is controller, service and dao.
+# JDBC_With_ModularApproach
+A modular JDBC project following MVC-style separation using three packages:
+- **controller**
+- **service**
+- **dao**
+  
+## Technology Used
+- Core Java  
+- JDBC  
+- MySQL
